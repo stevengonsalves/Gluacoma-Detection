@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environment ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- IDE & Editor ---
+.idea/
+.vscode/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temp ---
+*.log
+*.tmp
+
+# --- Databases ---
+*.sqlite3
+*.db
+*.sql
+
+# --- ML Models & Large Files ---
+*.h5
+*.hdf5
+*.pkl
+*.ckpt
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Test Data ---
+/Test Images/
+
+# --- Node (if frontend added later) ---
+node_modules/
+npm-debug.log
