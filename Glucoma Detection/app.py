@@ -41,8 +41,8 @@ db_config = {
 # Email configuration
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
-EMAIL_ADDRESS = "soujanya0323@gmail.com"
-EMAIL_PASSWORD = "xuns gmxl ggif xkma"
+EMAIL_ADDRESS = ""
+EMAIL_PASSWORD = ""
 
 
 def get_db_connection():
